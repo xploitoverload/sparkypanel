@@ -1,0 +1,4 @@
+BOT_TOKEN="YOUR_BOT_TOKEN" # get this value from @BotFather, required
+ADMIN="YOUR_TELEGRAM_ID" # your telegram ID, required
+DOMAIN="your.domain.tld" # your VPS domain, required
+
